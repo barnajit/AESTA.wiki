@@ -1,4 +1,6 @@
 Beauty is a subjective thing. However, if mathematics can somehow predict your choices, it is as if a part of you can live forever. So, why not try to train a neural net such that it can predict if an image will be liked by you or not on Instagram.
+So even if I am gone, my friends on Instagram can know if I would have liked the picture they just uploaded ;).
+
 
 For this:
 1. Download as many images from the web as you can , add your own clicked pics too.
