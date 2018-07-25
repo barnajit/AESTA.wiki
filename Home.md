@@ -10,3 +10,7 @@ For this:
 5. This low level features will be fed to an adaptation network which will learn from scratch whether you like the picture or whether you don't.
 6. After training is complete, you can use the trained model to predict whether the test image prediction is the same as that of your own. For a better understanding, you can use the final layer sigmoid activation output numerical value.
 7. You can test with batches of images of the same category (such as Mountains or Sea) to judge whether you favour such scenes in an image. For me, turns out I tend to like images which have more of colour **BLUE**.
+
+
+Image AESTA likes 👍 
+![](https://github.com/barnajit/AESTA/blob/master/IMG_0236.JPG)
